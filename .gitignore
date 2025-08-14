@@ -1,0 +1,59 @@
+# --- Build outputs ---
+[Bb]in/
+[Oo]bj/
+publish/
+out/
+artifacts/
+
+# --- Test & coverage ---
+TestResults/
+*.coverage
+*.coveragexml
+.coverage/
+coverage/
+
+# --- NuGet ---
+*.nupkg
+*.snupkg
+packages/
+**/packages/*
+
+# --- User-specific / IDE ---
+.vs/
+*.user
+*.rsuser
+*.suo
+*.userosscache
+*.sln.docstates
+
+# Rider / ReSharper
+.idea/
+.ReSharper*/
+*_ReSharper.Caches/
+
+# VS Code (opcional manter se você não versiona configs de workspace)
+.vscode/
+
+# --- Logs & temp ---
+*.log
+logs/
+*.pid
+*.seed
+*.tmp
+
+# --- OS files ---
+.DS_Store
+Thumbs.db
+
+# --- Publish profiles (evitar secrets acidentais) ---
+Properties/PublishProfiles/
+
+# --- Secrets / configs locais ---
+secrets.json
+appsettings.Development.json
+appsettings.Local.json
+**/appsettings.*.local.json
+
+# --- Docker / container (se não usar) ---
+#docker-compose.override.yml
+#*.env
